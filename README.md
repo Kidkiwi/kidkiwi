@@ -27,20 +27,6 @@ I'm a **Unity Developer** and co-founder of **Matchala Games**. I focus on C# en
 
 ---
 
-### 📊 Activity & Stats
-
-![Followers](https://img.shields.io/github/followers/kidkiwi?label=Followers&style=flat-square&color=239120)
-![Public Repos](https://img.shields.io/github/repos-per-user/kidkiwi?label=Public%20Repos&style=flat-square&color=31A8FF)
-
-> *Note: If you still want the graphical cards, you can re-add `github-readme-stats` using this formatted fallback block below once their Vercel API instance resets:*
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=kidkiwi&show_icons=true&theme=tokyonight&count_private=true" alt="Joshua's GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kidkiwi&layout=compact&theme=tokyonight&hide=html,css" alt="Top Languages" width="48%" />
-</p>
-
----
-
 ### 📬 Connect With Me
 
 * 🌐 **Studio:** [matchalagames.com](https://matchalagames.com)
